@@ -1,0 +1,12 @@
+from datetime import datetime
+
+
+def generate_alert(message):
+
+    timestamp = datetime.now().strftime(
+        "%H:%M:%S"
+    )
+
+    return (
+        f"🚨 [{timestamp}] {message}"
+    )
